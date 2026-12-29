@@ -1,0 +1,20 @@
+// Branches: [id, name, description, group]
+window.HV=window.HV||{};
+HV.BR=[["dsa","Data Structures & Algorithms","Problem solving for coding rounds, from arrays to dynamic programming.","Foundations"],
+["cs","CS Fundamentals","Operating systems, networks, databases and the languages interviews assume.","Foundations"],
+["sysdesign","System Design","Design scalable systems and talk through trade-offs.","Foundations"],
+["career","Career & Interviews","Resumes, behavioural rounds, open source and offers.","Foundations"],
+["aieng","AI Engineer","Build products on LLMs: RAG, agents, evals and deployment.","AI & Data"],
+["appliedai","Applied AI Engineer","Take models from notebook to production and keep them working.","AI & Data"],
+["fde","Forward Deployed Engineer","Engineer inside customer problems: scope, build and ship on site.","AI & Data"],
+["ml","Machine Learning Engineer","Core ML and deep learning, then training and serving at scale.","AI & Data"],
+["ds","Data Science & Analytics","Statistics, SQL, experiments and telling stories with data.","AI & Data"],
+["de","Data Engineering","Pipelines, warehouses and streaming systems.","AI & Data"],
+["backend","Backend Engineering","APIs, databases and services that stay up.","Software"],
+["fullstack","Full Stack Engineering","Ship whole products, browser to database.","Software"],
+["frontend","Frontend Engineering","Modern JavaScript, React, CSS and web performance.","Software"],
+["mobile","Mobile App Development","Android, iOS and cross-platform apps.","Software"],
+["qa","QA & Test Automation","Testing strategy, automation frameworks and performance tests.","Software"],
+["devops","DevOps & SRE","Linux, containers, CI/CD, infrastructure as code and reliability.","Infrastructure"],
+["cloud","Cloud Engineering","AWS, Azure and Google Cloud architecture and certifications.","Infrastructure"],
+["security","Cybersecurity","Web security, cryptography and hands-on labs.","Infrastructure"]];
